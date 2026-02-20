@@ -1,4 +1,4 @@
-# skill-checkup
+# Miracle Check-Up Skill
 
 A health check skill for your [Claude Code](https://docs.anthropic.com/en/docs/claude-code) skills library. Detects broken references, missing dependencies, frontmatter issues, duplicate triggers, and dependency drift across all installed skills.
 
