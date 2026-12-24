@@ -26,10 +26,11 @@ Copy the skill folder to your Claude Code skills directory:
 
 ```bash
 # Clone the repo
-git clone https://github.com/vasilievyakov/skill-checkup.git
+git clone https://github.com/vasilievyakov/miracle-checkup-skill.git
 
 # Copy to your skills directory
-cp -r skill-checkup ~/.claude/skills/skill-checkup
+mkdir -p ~/.claude/skills/skill-checkup
+cp miracle-checkup-skill/SKILL.md ~/.claude/skills/skill-checkup/
 ```
 
 Or manually: download `SKILL.md` and place it at `~/.claude/skills/skill-checkup/SKILL.md`.
